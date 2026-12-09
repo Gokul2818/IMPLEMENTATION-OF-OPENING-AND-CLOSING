@@ -58,7 +58,11 @@ Compare the original, opened, and closed images.
 
 ## Program
 
-```
+```python
+### EX : 10 IMPLEMENTATION-OF-OPENING-AND-CLOSING
+### Name : GOKUL S
+### Reg No : 212224240045
+
 import cv2
 import numpy as np
 import matplotlib.pyplot as plt
@@ -71,7 +75,7 @@ font = cv2.FONT_HERSHEY_SIMPLEX
 cv2.putText(image, 'GOKUL S', (100, 250), font, 1, (255, 255, 255), 2, cv2.LINE_AA)
 ```
 
-```
+```python
 # Create a simple square kernel (3x3)
 kernel = np.ones((3, 3), np.uint8)
 
@@ -81,7 +85,7 @@ plt.title("Input Image with Text")
 plt.axis('off')
 ```
 
-```
+```python
 # Opening is erosion followed by dilation
 opened_image = cv2.morphologyEx(image, cv2.MORPH_OPEN, kernel)
 
@@ -91,7 +95,7 @@ plt.title("Opening Operation")
 plt.axis('off')
 ```
 
-```
+```python
 # Closing is dilation followed by erosion
 closed_image = cv2.morphologyEx(image, cv2.MORPH_CLOSE, kernel)
 
